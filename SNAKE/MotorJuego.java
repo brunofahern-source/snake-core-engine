@@ -93,6 +93,7 @@ public class MotorJuego {
      * FUNCIONALIDAD AVANZADA 1: Detector de colisiones simple.
      * Verifica matemáticamente si la cabeza de la serpiente colisiona con la comida o los límites.
      */
+	// Lógica avanzada: Detector de colisiones
     private void verificarColisiones() {
         Serpiente serpiente = null;
         Comida comida = null;
